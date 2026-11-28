@@ -21,8 +21,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Generate activity graph
-        run: python .github/scripts/activity_graph.py
+      - name: Generate activity graph and streak card
+        run: |
+          python .github/scripts/activity_graph.py
+          python .github/scripts/streak_card.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}

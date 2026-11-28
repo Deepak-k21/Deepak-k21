@@ -189,7 +189,7 @@ AI recipe platform, and a political-news assistant built with Python + Flutter.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Deepak-k21&hide_border=true&background=0B0F1A&ring=00D4FF&fire=A78BFA&currStreakLabel=00D4FF&sideLabels=C9D1D9&currStreakNum=E6F1FF&sideNums=E6F1FF&dates=8B949E&stroke=3B1F6E" width="70%" alt="Streak" />
+  <img src="./assets/streak.svg" width="80%" alt="Contribution streaks" />
 </p>
 
 <p align="center">
