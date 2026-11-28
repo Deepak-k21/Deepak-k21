@@ -193,7 +193,7 @@ AI recipe platform, and a political-news assistant built with Python + Flutter.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Deepak-k21&bg_color=0B0F1A&color=C9D1D9&line=00D4FF&point=A78BFA&area=true&area_color=3B1F6E&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Activity graph" />
+  <img src="./assets/activity-graph.svg" width="100%" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
