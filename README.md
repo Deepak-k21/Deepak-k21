@@ -14,7 +14,7 @@
   <a href="https://x.com/Deepak132157721"><img src="https://img.shields.io/badge/X-0B0F1A?style=for-the-badge&logo=x&logoColor=E6F1FF" alt="X" /></a>
   <a href="https://youtube.com/@deepakk-to5yu"><img src="https://img.shields.io/badge/YouTube-0B0F1A?style=for-the-badge&logo=youtube&logoColor=FF3D57" alt="YouTube" /></a>
   <a href="mailto:deepakkannika2@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F1A?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" /></a>
-  <a href="https://github.com/Deepak-k21/portfolio"><img src="https://img.shields.io/badge/3D%20Portfolio-0B0F1A?style=for-the-badge&logo=threedotjs&logoColor=E6F1FF" alt="Portfolio" /></a>
+  <a href="https://deepakkportfolio-zeta.vercel.app/"><img src="https://img.shields.io/badge/3D%20Portfolio-0B0F1A?style=for-the-badge&logo=threedotjs&logoColor=E6F1FF" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
@@ -70,8 +70,9 @@ Mobile-first fintech / funds platform with login, a personal dashboard and
 </td>
 <td width="50%" valign="top">
 
-#### 🌌 [3D Portfolio](https://github.com/Deepak-k21/portfolio)
+#### 🌌 [3D Portfolio](https://deepakkportfolio-zeta.vercel.app/)
 My career story told through a fully 3D, animated web experience.
+[Live site](https://deepakkportfolio-zeta.vercel.app/) · [Source](https://github.com/Deepak-k21/portfolio)
 <br/><img src="https://img.shields.io/badge/TypeScript-0B0F1A?style=flat-square&logo=typescript" /> <img src="https://img.shields.io/badge/Three.js-0B0F1A?style=flat-square&logo=threedotjs" /> <img src="https://img.shields.io/badge/React-0B0F1A?style=flat-square&logo=react" />
 
 </td>
