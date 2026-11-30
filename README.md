@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/coding.gif" width="85%" alt="Coding at the desk" />
+  <img src="./assets/coding.gif" width="90%" alt="Coding at the desk" />
 </p>
 
 <p align="center">
