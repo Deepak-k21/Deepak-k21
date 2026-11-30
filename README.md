@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dev-typing.svg" width="100%" alt="Animated illustration: Deepak coding at his desk, front view" />
+  <img src="./assets/coding.gif" width="85%" alt="Coding at the desk" />
 </p>
 
 <p align="center">
