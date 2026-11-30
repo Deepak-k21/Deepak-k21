@@ -13,8 +13,6 @@
 .feat   { animation: look 10s ease-in-out infinite; }
 .blink  { animation: blink 5s infinite; transform-box: fill-box; transform-origin: center; }
 .f      { animation: tap .5s ease-in-out infinite; transform-box: fill-box; transform-origin: top; }
-.handL  { animation: shiftL 3s ease-in-out infinite; }
-.handR  { animation: shiftR 3.6s ease-in-out infinite; }
 .steam  { animation: steam 4s ease-in-out infinite; }
 .spillL { animation: spill 10s ease-in-out infinite; }
 .spillR { animation: spill 10s ease-in-out -5s infinite; }
