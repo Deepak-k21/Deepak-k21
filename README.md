@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/dev-typing.svg" width="100%" alt="Animated illustration: Deepak coding at his desk, front view" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/deepak-k-e/"><img src="https://img.shields.io/badge/LinkedIn-0B0F1A?style=for-the-badge&logo=linkedin&logoColor=00D4FF" alt="LinkedIn" /></a>
   <a href="https://x.com/Deepak132157721"><img src="https://img.shields.io/badge/X-0B0F1A?style=for-the-badge&logo=x&logoColor=E6F1FF" alt="X" /></a>
   <a href="https://youtube.com/@deepakk-to5yu"><img src="https://img.shields.io/badge/YouTube-0B0F1A?style=for-the-badge&logo=youtube&logoColor=FF3D57" alt="YouTube" /></a>
@@ -132,6 +136,10 @@ AI recipe platform, and a political-news assistant built with Python + Flutter.
 
 <!-- ───────────────────────── SKILLS ───────────────────────── -->
 <h2 align="center">◆ Tech Arsenal ◆</h2>
+
+<p align="center">
+  <img src="./assets/skills-terminal.svg" width="100%" alt="Animated terminal listing skill levels" />
+</p>
 
 <table align="center">
 <tr><td align="right" width="170"><b>Languages</b></td>
