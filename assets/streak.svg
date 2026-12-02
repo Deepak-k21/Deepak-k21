@@ -23,7 +23,7 @@
 <line x1="600" y1="36" x2="600" y2="184" stroke="#3B1F6E"/>
 
 <g class="fade" style="animation-delay:.1s">
-  <text x="150" y="92" class="num">1,902</text>
+  <text x="150" y="92" class="num">1,905</text>
   <text x="150" y="128" class="lbl">Total Contributions</text>
   <text x="150" y="152" class="date">Aug 28, 2024 – Present</text>
 </g>
@@ -35,7 +35,7 @@
 <g class="fade" style="animation-delay:.5s">
   <text x="450" y="107" class="big">1</text>
   <text x="450" y="170" class="lbl cur">Current Streak</text>
-  <text x="450" y="192" class="date">Nov 30, 2026</text>
+  <text x="450" y="192" class="date">Dec 02, 2026</text>
 </g>
 
 <g class="fade" style="animation-delay:.8s">
