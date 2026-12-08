@@ -23,7 +23,7 @@
 <line x1="600" y1="36" x2="600" y2="184" stroke="#3B1F6E"/>
 
 <g class="fade" style="animation-delay:.1s">
-  <text x="150" y="92" class="num">1,905</text>
+  <text x="150" y="92" class="num">1,910</text>
   <text x="150" y="128" class="lbl">Total Contributions</text>
   <text x="150" y="152" class="date">Aug 28, 2024 – Present</text>
 </g>
@@ -33,9 +33,9 @@
         transform="rotate(-90 450 94)" filter="url(#glow)" class="ringa"/>
 <g class="flame"><path d="M450 36 c6 8 12 12 8 22 c-2 5 -6 6 -8 6 c-2 0 -6 -1 -8 -6 c-3 -7 2 -12 4 -16 c1 4 3 6 4 6 c0 -4 -2 -8 0 -12z" fill="#A78BFA" stroke="#0B0F1A" stroke-width="3"/></g>
 <g class="fade" style="animation-delay:.5s">
-  <text x="450" y="107" class="big">0</text>
+  <text x="450" y="107" class="big">1</text>
   <text x="450" y="170" class="lbl cur">Current Streak</text>
-  <text x="450" y="192" class="date">—</text>
+  <text x="450" y="192" class="date">Dec 07, 2026</text>
 </g>
 
 <g class="fade" style="animation-delay:.8s">
